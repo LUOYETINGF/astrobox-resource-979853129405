@@ -1,0 +1,35 @@
+{
+  "item": {
+    "id": "979853129405",
+    "restype": "watchface",
+    "name": "镂空视界",
+    "description": "双样式多功能表盘\n支持步数，卡路里，步数目标等十个数据自定义\n两个样式（息屏随主表盘）自由选择",
+    "preview": [
+      "media/41471.jpg",
+      "media/41470.jpg"
+    ],
+    "icon": "media/41468.jpg",
+    "cover": "media/41467.jpg",
+    "author": [
+      {
+        "name": "LUOYETINGFENG",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "小红书",
+      "url": "https://xhslink.com/o/6Te2Y3Cl8Jb",
+      "icon": "Bread"
+    }
+  ],
+  "downloads": {
+    "xmb9p": {
+      "version": "1",
+      "file_name": "downloads/镂空视界.bin",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
